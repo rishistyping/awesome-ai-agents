@@ -52,8 +52,25 @@ To filter the products by categories and use-cases, see the 🌟 [web version of
 The list is done according to our best knowledge, although definitely not comprehensive. Check out also <a href="https://github.com/e2b-dev/awesome-sdks-for-ai-agents">the Awesome List of SDKs for AI Agents</a>.
 Discussion and feedback appreciated! :heart:
 
-## Have anything to add?
+## Table of Contents
+- 🌐 [Web version of this list](https://e2b.dev/ai-agents)
+- 📝 [Submit a new product](https://forms.gle/UXQFCogLYrPFvfoUA)
+- 🧩 [Open-source projects](#open-source-projects)
+- 🏢 [Closed-source projects and companies](#closed-source-projects-and-companies)
+- 🤝 [Contributing](#contributing)
+- 🛠️ [E2B — Code Interpreting for AI apps](#check-out-e2b---code-interpreting-for-ai-apps)
+- 💬 [Join the community](#join-the-community)
+- 📄 [License](#license)
+
+<a id="have-anything-to-add"></a>
+## Contributing
 Create a pull request or fill in this [form](https://forms.gle/UXQFCogLYrPFvfoUA). Please keep the alphabetical order and in the correct category.
+
+- Include a short 1–2 sentence description.
+- Add useful links (e.g., GitHub, Docs, Website, Paper, Demo, Discord).
+- Use relevant tags/categories to help discovery (e.g., build-your-own, multi-agent, general-purpose).
+- SDKs, frameworks, and tooling belong to the companion list: [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents).
+- Avoid promotional-only or affiliate links.
 
 For adding AI agents'-related SDKs, frameworks and tools, please visit [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents). This list is only for AI assistants and agents.
 
@@ -5589,3 +5606,8 @@ We are open-source and you can get started with E2B [here](https://e2b.dev/docs?
 
 
 -->
+
+## License
+Content is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license. See [`LICENSE.md`](./LICENSE.md) for details.
+
+Product names and logos are property of their respective owners.
